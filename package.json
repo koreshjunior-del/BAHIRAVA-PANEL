@@ -1,19 +1,11 @@
 {
-  "name": "Bug-Web",
-  "version": "1.0.0",
-  "author": "SABIR7718",
+  "name": "sayan-bug-web-safe-lab",
+  "version": "1.1.0",
+  "private": true,
   "scripts": {
-    "start": "node index.js"
+    "start": "node server.js"
   },
   "dependencies": {
-    "@sabir7718/log": "latest",
-    "@whiskeysockets/baileys": "^6.7.18"
-    "chalk": "4",
-    "cors": "^2.8.6",
-    "express": "^5.2.1",
-    "form-data": "^4.0.5",
-    "jimp": "^1.6.0",
-    "node-fetch": "2",
-    "pino": "^10.3.1"
+    "express": "^5.2.1"
   }
 }
